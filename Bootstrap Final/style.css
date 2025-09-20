@@ -1,0 +1,68 @@
+body {
+    font-family: sans-serif;
+    padding-top: 0;
+}
+
+#cabecalho {
+    background-image: url(".Assets/background/background.jpg");
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-color: rgba(65, 30, 180, 0.5);
+}
+
+#logo {
+    width: 245px;
+    height: 241px;
+    border-radius: 50%;
+}
+
+.navbar-nav .nav-link.active {
+    font-weight: bold;
+}
+
+main h2 {
+    margin-bottom: 1.5rem;
+    color: #080707;
+    border-bottom: 2px solid #030202;
+    padding-bottom: 0.5rem;
+    display: inline-block;
+}
+
+main hr {
+    margin-top: 3rem;
+    margin-bottom: 3rem;
+}
+
+.card {
+    border: none;
+    box-shadow: 0.4px 8px rgba(5, 6, 5, 0.1);
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+#contato a,
+#redes a.btn {
+    text-decoration: none;
+}
+
+#contato a:hover,
+#redes a.btn:hover {
+    text-decoration: underline;
+}
+
+.social-links-main i {
+    margin-right: 5px;
+}
+
+.footer-social-links a {
+    transition: opacity 0.3s ease;
+    text-decoration: none;
+}
+
+.footer-social-links a:hover {
+    opacity: 0.8;
+}
